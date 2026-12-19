@@ -1,10 +1,4 @@
-admin
-root
 user
 msfadmin
-service
-postgres
-test
-guest
-ftp
-vagrant
+admin
+root
